@@ -9,7 +9,7 @@ window.LAB_DATA = {
     institution: "Google DeepMind",
     director: "Alex Imas",
     locations: ["New York, NY", "London, UK"],
-    updated: "November 2026"
+    updated: "December 2026"
   },
 
   coreMembers: [
@@ -94,6 +94,18 @@ window.LAB_DATA = {
   ],
 
   papers: [
+    {
+      id: "paper-patchwork-agi",
+      title: "Patchwork AGI: a safety framework",
+      authors: ["Nenad Tomašev", "Matija Franklin", "Julian Jacobs", "Sébastien Krier", "Simon Osindero"],
+      authorIds: ["julian-jacobs", "seb-krier"],
+      date: "November 2026",
+      pillar: "agents-markets",
+      url: "https://www.nature.com/articles/s41467-026-79141-0",
+      pdfUrl: "https://www.nature.com/articles/s41467-026-79141-0.pdf",
+      manuscriptLabel: "Nature Communications ↗",
+      abstract: "AI safety research has focused on safeguarding individual systems, assuming an eventual monolithic artificial general intelligence (AGI) or artificial superintelligence (ASI). Yet, capabilities may also emerge from the collective intelligence achieved through coordination in multi-agent systems. We argue this patchwork AGI hypothesis is plausible, underexplored, and urgent given the rapid deployment of advanced AI agents capable of tool use, communication, and collaboration. We propose a framework for patchwork AGI safety that moves beyond evaluating individual agents, centring instead on the governance of agentic ecosystems through robust mechanisms, detection infrastructure, containment protocols, and accountability structures to mitigate risks."
+    },
     {
       id: "paper-what-is-work-for",
       title: "What is Work For? Labor, Politics, and Meaning in the Age of AI",
