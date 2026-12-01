@@ -441,7 +441,7 @@ a {
 }
 
 /* ============================================================================
-   2, 3, 4. PAPERS & WRITINGS TABLE (Strict 3-Column Alignment: Title | Authors | Topic)
+   2, 3, 4. PAPERS & WRITINGS TABLE (4-Column Alignment: Title | Authors | Venue/Outlet | Topic)
    ============================================================================ */
 .topic-filter-bar {
   display: flex;
@@ -500,12 +500,9 @@ a {
   color: var(--text-muted);
 }
 
-.papers-grid {
-  grid-template-columns: minmax(0, 48%) minmax(0, 33%) minmax(0, 19%);
-}
-
+.papers-grid,
 .essays-grid {
-  grid-template-columns: minmax(0, 43%) minmax(0, 23%) minmax(0, 15%) minmax(0, 19%);
+  grid-template-columns: minmax(0, 37fr) minmax(0, 21fr) minmax(0, 23fr) minmax(148px, 19fr);
 }
 
 .writing-table-head > div:last-child {
@@ -562,7 +559,8 @@ a {
 }
 
 .writing-authors,
-.writing-outlet {
+.writing-outlet,
+.writing-venue {
   font-family: var(--font-sans);
   font-size: 0.83rem;
   color: var(--text-secondary);
@@ -571,6 +569,22 @@ a {
 
 .writing-outlet {
   color: var(--text-muted);
+}
+
+.writing-venue strong {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.writing-venue em {
+  font-style: italic;
+}
+
+.writing-venue strong em,
+.writing-venue em strong {
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text);
 }
 
 .writing-topic-cell {
@@ -713,6 +727,9 @@ body.edit-mode .edit-mode-banner {
     border-right: none;
     padding-right: 0;
   }
+  .writing-table-head {
+    display: none;
+  }
   [data-design="index"] .writing-main {
     grid-template-columns: 1fr;
     gap: 0.25rem;
@@ -720,6 +737,11 @@ body.edit-mode .edit-mode-banner {
   .writing-main {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+  .writing-topic-cell {
+    justify-content: flex-start;
+    text-align: left;
+    margin-top: 0.2rem;
   }
   .writing-meta {
     text-align: left;

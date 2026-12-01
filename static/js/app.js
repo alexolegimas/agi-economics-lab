@@ -2,7 +2,7 @@
  * AGI Economics Lab @GoogleDeepMind
  * Super-Minimalist Table Controller:
  * - 01 Lab Members (click to filter, click again or click outside to reset)
- * - 02 Papers (Title | Authors | Topic -> expands Abstract + SSRN/arXiv/PDF link)
+ * - 02 Papers (Title | Authors | Publication / Status | Topic -> expands Abstract + SSRN/arXiv/PDF link)
  * - 03 Essays & Popular Writings (Title | Authors | Outlet | Topic -> expands Summary + Essay link)
  * - Live Micro-Edit Mode
  */
@@ -149,12 +149,14 @@
     const topicLabel = TOPIC_MAP[topicKey] || "Economics of AGI";
     const isTopicActive = state.topicFilter === topicKey;
     const label = p.manuscriptLabel || "Manuscript ↗";
+    const venue = p.venue || "Working Paper";
 
     return `
       <article class="writing-row" data-row-id="${p.id}">
         <div class="writing-main papers-grid toggle-drawer-trigger">
           <div class="writing-title"><span class="ref-code">[${refCode}]</span><span data-editable="true" data-ref="${refCode}-TITLE">${p.title}</span></div>
           <div class="writing-authors" data-editable="true" data-ref="${refCode}-AUTHORS">${p.authors.join(", ")}</div>
+          <div class="writing-venue" data-editable="true" data-ref="${refCode}-VENUE">${venue}</div>
           <div class="writing-topic-cell">
             <button type="button" class="topic-tag filter-topic-trigger ${isTopicActive ? "active-topic" : ""}" data-topic="${topicKey}" data-editable="true" data-ref="${refCode}-TOPIC">${topicLabel}</button>
           </div>

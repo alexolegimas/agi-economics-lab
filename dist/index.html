@@ -449,7 +449,7 @@ a {
 }
 
 /* ============================================================================
-   2, 3, 4. PAPERS & WRITINGS TABLE (Strict 3-Column Alignment: Title | Authors | Topic)
+   2, 3, 4. PAPERS & WRITINGS TABLE (4-Column Alignment: Title | Authors | Venue/Outlet | Topic)
    ============================================================================ */
 .topic-filter-bar {
   display: flex;
@@ -508,12 +508,9 @@ a {
   color: var(--text-muted);
 }
 
-.papers-grid {
-  grid-template-columns: minmax(0, 48%) minmax(0, 33%) minmax(0, 19%);
-}
-
+.papers-grid,
 .essays-grid {
-  grid-template-columns: minmax(0, 43%) minmax(0, 23%) minmax(0, 15%) minmax(0, 19%);
+  grid-template-columns: minmax(0, 37fr) minmax(0, 21fr) minmax(0, 23fr) minmax(148px, 19fr);
 }
 
 .writing-table-head > div:last-child {
@@ -570,7 +567,8 @@ a {
 }
 
 .writing-authors,
-.writing-outlet {
+.writing-outlet,
+.writing-venue {
   font-family: var(--font-sans);
   font-size: 0.83rem;
   color: var(--text-secondary);
@@ -579,6 +577,22 @@ a {
 
 .writing-outlet {
   color: var(--text-muted);
+}
+
+.writing-venue strong {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.writing-venue em {
+  font-style: italic;
+}
+
+.writing-venue strong em,
+.writing-venue em strong {
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text);
 }
 
 .writing-topic-cell {
@@ -721,6 +735,9 @@ body.edit-mode .edit-mode-banner {
     border-right: none;
     padding-right: 0;
   }
+  .writing-table-head {
+    display: none;
+  }
   [data-design="index"] .writing-main {
     grid-template-columns: 1fr;
     gap: 0.25rem;
@@ -728,6 +745,11 @@ body.edit-mode .edit-mode-banner {
   .writing-main {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+  .writing-topic-cell {
+    justify-content: flex-start;
+    text-align: left;
+    margin-top: 0.2rem;
   }
   .writing-meta {
     text-align: left;
@@ -788,6 +810,7 @@ body.edit-mode .edit-mode-banner {
         <div class="writing-table-head papers-grid">
           <div>Title</div>
           <div>Authors</div>
+          <div>Publication / Status</div>
           <div>Topic</div>
         </div>
         <div class="writing-list" id="papers-list"></div>
@@ -923,6 +946,7 @@ window.LAB_DATA = {
       title: "Patchwork AGI: a safety framework",
       authors: ["Nenad Tomašev", "Matija Franklin", "Julian Jacobs", "Sébastien Krier", "Simon Osindero"],
       authorIds: ["julian-jacobs", "seb-krier"],
+      venue: "<strong><em>Nature Communications</em></strong>, 2026",
       date: "November 2026",
       pillar: "agents-markets",
       url: "https://www.nature.com/articles/s41467-026-79141-0",
@@ -935,6 +959,7 @@ window.LAB_DATA = {
       title: "What is Work For? Labor, Politics, and Meaning in the Age of AI",
       authors: ["Julian Jacobs"],
       authorIds: ["julian-jacobs"],
+      venue: "Working Paper",
       date: "November 2026",
       pillar: "labor-policy",
       url: "https://arxiv.org/abs/2610.39375",
@@ -947,6 +972,7 @@ window.LAB_DATA = {
       title: "Decision Models as Scalable Economic Surrogates that Capture Human Variation",
       authors: ["Maxime Saxena", "Fabio Caccioli", "R. Maria del Rio-Chanona"],
       authorIds: ["maria-del-rio-chanona"],
+      venue: "Working Paper",
       date: "November 2026",
       pillar: "agents-markets",
       url: "https://arxiv.org/abs/2611.05553",
@@ -959,6 +985,7 @@ window.LAB_DATA = {
       title: "Organizing Intelligence",
       authors: ["Alex Imas", "Andrew Koh", "Shane Legg"],
       authorIds: ["alex-imas"],
+      venue: "Working Paper",
       date: "October 2026",
       pillar: "agi-macro",
       url: "https://arxiv.org/abs/2611.05417",
@@ -970,6 +997,7 @@ window.LAB_DATA = {
       title: "Economic Policy for AGI",
       authors: ["Julian Jacobs", "Alex Imas"],
       authorIds: ["julian-jacobs", "alex-imas"],
+      venue: "Working Paper",
       date: "September 2026",
       pillar: "labor-policy",
       url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7470000",
@@ -981,6 +1009,7 @@ window.LAB_DATA = {
       title: "AI in Science: Early Insights",
       authors: ["Mihai Codreanu", "Alex Imas", "Juan Mateos-Garcia", "et al."],
       authorIds: ["alex-imas", "julian-jacobs"],
+      venue: "Working Paper",
       date: "September 2026",
       pillar: "ai-science",
       url: "https://arxiv.org/abs/2609.28504",
@@ -993,6 +1022,7 @@ window.LAB_DATA = {
       title: "Google's AI & Economy ATLAS v1.0: Mapping Gemini Usage in the Economy",
       authors: ["Zanna Iscenko", "Scott Strand", "et al."],
       authorIds: ["alex-imas", "julian-jacobs"],
+      venue: "Working Paper",
       date: "July 2026",
       pillar: "labor-policy",
       url: "https://arxiv.org/abs/2608.00038",
@@ -1005,6 +1035,7 @@ window.LAB_DATA = {
       title: "Did US Worker Retraining Reduce Participant Automation Exposure?",
       authors: ["Julian Jacobs", "Jordan Canedy"],
       authorIds: ["julian-jacobs"],
+      venue: "Working Paper",
       date: "May 2026",
       pillar: "labor-policy",
       url: "https://arxiv.org/abs/2605.03767",
@@ -1276,7 +1307,7 @@ window.LAB_DATA = {
  * AGI Economics Lab @GoogleDeepMind
  * Super-Minimalist Table Controller:
  * - 01 Lab Members (click to filter, click again or click outside to reset)
- * - 02 Papers (Title | Authors | Topic -> expands Abstract + SSRN/arXiv/PDF link)
+ * - 02 Papers (Title | Authors | Publication / Status | Topic -> expands Abstract + SSRN/arXiv/PDF link)
  * - 03 Essays & Popular Writings (Title | Authors | Outlet | Topic -> expands Summary + Essay link)
  * - Live Micro-Edit Mode
  */
@@ -1423,12 +1454,14 @@ window.LAB_DATA = {
     const topicLabel = TOPIC_MAP[topicKey] || "Economics of AGI";
     const isTopicActive = state.topicFilter === topicKey;
     const label = p.manuscriptLabel || "Manuscript ↗";
+    const venue = p.venue || "Working Paper";
 
     return `
       <article class="writing-row" data-row-id="${p.id}">
         <div class="writing-main papers-grid toggle-drawer-trigger">
           <div class="writing-title"><span class="ref-code">[${refCode}]</span><span data-editable="true" data-ref="${refCode}-TITLE">${p.title}</span></div>
           <div class="writing-authors" data-editable="true" data-ref="${refCode}-AUTHORS">${p.authors.join(", ")}</div>
+          <div class="writing-venue" data-editable="true" data-ref="${refCode}-VENUE">${venue}</div>
           <div class="writing-topic-cell">
             <button type="button" class="topic-tag filter-topic-trigger ${isTopicActive ? "active-topic" : ""}" data-topic="${topicKey}" data-editable="true" data-ref="${refCode}-TOPIC">${topicLabel}</button>
           </div>
