@@ -40,6 +40,19 @@ window.LAB_DATA = {
       ]
     },
     {
+      id: "maryam-farboodi",
+      ldap: "maryamfarboodi",
+      name: "Maryam Farboodi",
+      role: "Visiting Researcher",
+      secondaryRole: "Associate Professor of Finance, Cornell SC Johnson College of Business",
+      location: "Cambridge, MA",
+      office: "Google DeepMind Cambridge",
+      photo: "static/images/maryam_farboodi.jpg",
+      links: [
+        { label: "Website", url: "https://sites.google.com/site/maryamfarboodi/" }
+      ]
+    },
+    {
       id: "alex-imas",
       ldap: "imasa",
       name: "Alex Imas",
