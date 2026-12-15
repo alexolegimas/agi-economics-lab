@@ -27,6 +27,19 @@ window.LAB_DATA = {
       ]
     },
     {
+      id: "isaiah-andrews",
+      ldap: "isaiahsandrews",
+      name: "Isaiah Andrews",
+      role: "Visiting Researcher",
+      secondaryRole: "Professor of Economics, MIT",
+      location: "Cambridge, MA",
+      office: "Google DeepMind Cambridge",
+      photo: "static/images/isaiah_andrews.jpg",
+      links: [
+        { label: "Website", url: "https://economics.mit.edu/people/faculty/isaiah-andrews" }
+      ]
+    },
+    {
       id: "maria-del-rio-chanona",
       ldap: "delriochanona",
       name: "Maria del Rio-Chanona",
@@ -107,6 +120,19 @@ window.LAB_DATA = {
   ],
 
   papers: [
+    {
+      id: "paper-intelligence-as-a-resource",
+      title: "Intelligence as a Resource",
+      authors: ["Sébastien Krier"],
+      authorIds: ["seb-krier"],
+      venue: "Working Paper",
+      date: "December 2026",
+      pillar: "agents-markets",
+      url: "https://arxiv.org/abs/2612.04545",
+      pdfUrl: "https://arxiv.org/pdf/2612.04545",
+      manuscriptLabel: "arXiv Manuscript ↗",
+      abstract: "Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governance prescriptions. In this paper, I unpack K. Eric Drexler's Comprehensive AI Services framework, his work with Mark S. Miller on agoric open systems, and wider associated scholarship in institutional economics, cognitive science, modular engineering, and evolutionary biology. The aim is to articulate and develop an alternative ontology that treats intelligence as a resource to be harnessed rather than a separate species to co-habit or compete with. I argue that modern AI systems are better understood as ecosystems of modular, task-bounded services. As with institutions and other such complex systems, this enables developers more control than is sometimes assumed: for example through multi-agent segmentation, abstraction boundaries enforced by harnesses, and iterative systems engineering. In doing so, I revisit certain canonical concepts such as singletons, instrumental convergence, preference stability, evolutionary competition, recursive self-improvement, and \"solving\" alignment. I conclude that an engineering- and institution-centered ontology better captures how frontier AI operates and inherently preserves far greater human agency over its governance than alternatives."
+    },
     {
       id: "paper-patchwork-agi",
       title: "Patchwork AGI: a safety framework",
