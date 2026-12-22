@@ -19,8 +19,6 @@ window.LAB_DATA = {
       name: "Pedro Aldighieri",
       role: "Research Intern",
       secondaryRole: "PhD Candidate, Northwestern University",
-      location: "London, UK",
-      office: "Google DeepMind London",
       photo: "static/images/pedro_aldighieri.jpg",
       links: [
         { label: "Website", url: "https://p-aldighieri.github.io" }
@@ -32,8 +30,6 @@ window.LAB_DATA = {
       name: "Isaiah Andrews",
       role: "Visiting Researcher",
       secondaryRole: "Professor of Economics, MIT",
-      location: "Cambridge, MA",
-      office: "Google DeepMind Cambridge",
       photo: "static/images/isaiah_andrews.jpg",
       links: [
         { label: "Website", url: "https://economics.mit.edu/people/faculty/isaiah-andrews" }
@@ -45,8 +41,6 @@ window.LAB_DATA = {
       name: "Maria del Rio-Chanona",
       role: "Research Scientist",
       secondaryRole: "Assistant Professor, University College London",
-      location: "London, UK",
-      office: "Google DeepMind London",
       photo: "static/images/maria_del_rio_chanona.jpg",
       links: [
         { label: "Website", url: "https://mariadelriochanona.info" }
@@ -58,8 +52,6 @@ window.LAB_DATA = {
       name: "Maryam Farboodi",
       role: "Visiting Researcher",
       secondaryRole: "Associate Professor of Finance, Cornell SC Johnson College of Business",
-      location: "Cambridge, MA",
-      office: "Google DeepMind Cambridge",
       photo: "static/images/maryam_farboodi.jpg",
       links: [
         { label: "Website", url: "https://sites.google.com/site/maryamfarboodi/" }
@@ -71,8 +63,6 @@ window.LAB_DATA = {
       name: "Alex Imas",
       role: "Director of AGI Economics",
       secondaryRole: "Professor of Behavioral Science & Economics, University of Chicago Booth School of Business; NBER",
-      location: "New York, NY",
-      office: "Google DeepMind NYC",
       photo: "static/images/alex_imas.jpg",
       links: [
         { label: "Website", url: "https://www.aleximas.com" }
@@ -84,8 +74,6 @@ window.LAB_DATA = {
       name: "Julian Jacobs",
       role: "Research Scientist",
       secondaryRole: "",
-      location: "London, UK",
-      office: "Google DeepMind London",
       photo: "static/images/julian_jacobs.jpg",
       links: [
         { label: "Website", url: "https://www.juliandjacobs.com" }
@@ -97,8 +85,6 @@ window.LAB_DATA = {
       name: "Séb Krier",
       role: "Research Scientist",
       secondaryRole: "",
-      location: "New York, NY",
-      office: "Google DeepMind NYC",
       photo: "static/images/seb_krier.jpg",
       links: [
         { label: "Website", url: "https://www.sebkrier.com" }
@@ -110,11 +96,20 @@ window.LAB_DATA = {
       name: "Ben Moll",
       role: "Research Advisor",
       secondaryRole: "Professor of Economics, London School of Economics",
-      location: "London, UK",
-      office: "Google DeepMind London",
       photo: "static/images/ben_moll.jpg",
       links: [
         { label: "Website", url: "https://benjaminmoll.com" }
+      ]
+    },
+    {
+      id: "tris-papakonstantinou",
+      ldap: "trisp",
+      name: "Tris Papakonstantinou",
+      role: "Research Analyst",
+      secondaryRole: "PhD Candidate, University College London",
+      photo: "static/images/tris_papakonstantinou.jpg",
+      links: [
+        { label: "Scholar", url: "https://scholar.google.com/citations?user=zEHYHEoAAAAJ&hl=en" }
       ]
     }
   ],

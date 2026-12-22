@@ -106,7 +106,7 @@
                 .join("")}
             </div>
           </div>
-          <div class="person-role" data-editable="true" data-ref="${ref}-ROLE">${m.role} · ${m.location}</div>
+          <div class="person-role" data-editable="true" data-ref="${ref}-ROLE">${m.role}</div>
           ${affilHtml}
         </div>
       </div>
